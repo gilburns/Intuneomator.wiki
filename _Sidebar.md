@@ -7,6 +7,6 @@ Intuneomator Wiki:
 
 
 1.[Home](https://github.com/gilburns/intuneomator/wiki)
-+ [<FirstPageName>](https://github.com/gilburns/intuneomator/wiki/FAQ)
++ [FAQ](https://github.com/gilburns/intuneomator/wiki/FAQ)
 + [<SecondPageName>](https://github.com/gilburns/intuneomator/wiki/<SecondPageName>)
 + [<ThirdPageName>](https://github.com/gilburns/intuneomator/wiki/<ThirdPageName>)
