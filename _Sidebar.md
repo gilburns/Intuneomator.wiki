@@ -1,4 +1,6 @@
-I am a sidebar!
+Intuneomator Wiki:
 - [[Home]]
-- [[FAQ]]
+- [[FAQ]]  
+
+
 - [Intuneomator Code](https://github.com/gilburns/intuneomator)
