@@ -1,5 +1,5 @@
 # Choosing Between DMG and PKG Deployment Types in Intune for macOS
-
+ 
 ## Introduction
 
 When deploying applications to macOS devices through Microsoft Intune, administrators often encounter vendors offering both DMG (Apple Disk Image) and PKG (Package) file formats for the same application. While both formats ultimately install the same application to the /Applications folder, they differ in their installation methodology, management capabilities, and uninstall options. This guide focuses on the key differences to help you choose the right format for your environment.
