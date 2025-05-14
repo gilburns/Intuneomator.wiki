@@ -13,4 +13,4 @@ Intuneomator Wiki:
   
   
 2.[Troubleshooting]()
-+ [Intune macOS Deployment](https://github.com/gilburns/intuneomator/wiki/Intune-macOS-Deployment)
++ [Understanding Intune Deployment for macOS](https://github.com/gilburns/intuneomator/wiki/Intune-macOS-Deployment)
