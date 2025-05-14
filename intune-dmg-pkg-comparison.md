@@ -11,9 +11,8 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 | Installation Method | Direct copy of .app file to /Applications | Structured installation with potential scripting |
 | Scripting Capabilities | No pre/post-installation scripts | Supports pre/post-installation scripts |
 | Uninstall via Intune | Supports uninstallation | Uninstall not supported for unmanaged PKG |
-| File Size Limit in Intune | 2GB | 8GB for unmanaged PKG |
-| Installation Simplicity | Higher | Lower |
-| Installation Customization | Limited | Extensive |
+| File Size Limit in Intune | 8GB | 8GB for unmanaged PKG |
+| Installation Customization | None | Extensive with pre and post scripts |
 | Full Disk Access | Required for updates/deletions | Not required for basic functionality |
 
 ## Key Differences
@@ -52,10 +51,10 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 - Requires manual removal or deployment of a separate uninstallation script
 - Applications remain on the device even after MDM profile removal
 
-### 4. Size Limitations
+### 4. Size Limitations (Same for both types)
 
 **DMG Deployment**:
-- Limited to 2GB in Intune
+- Supports up to 8GB for DMG files
 
 **PKG Deployment**:
 - Supports up to 8GB for unmanaged PKG files
@@ -80,9 +79,7 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 
 2. **System Integration**: When the application requires additional components or configurations beyond simply copying files.
 
-3. **Larger Applications**: When deploying applications larger than 2GB.
-
-4. **Custom Configuration**: When you need to customize the application's installation or default settings.
+3. **Custom Configuration**: When you need to customize the application's installation or default settings.
 
 ## Decision Framework
 
@@ -96,11 +93,7 @@ When a vendor offers both formats and the application will be installed to the /
    - If yes → Choose DMG
    - If no → Either format works
 
-3. **Is the application larger than 2GB?**
-   - If yes → Choose PKG
-   - If no → Either format works
-
-4. **Will you need to customize the installation?**
+3. **Will you need to customize the installation?**
    - If yes → Choose PKG
    - If no → Consider DMG
 
@@ -110,9 +103,7 @@ When a vendor offers both formats and the application will be installed to the /
 
 1. **File Content**: The DMG file must contain only .app files.
 
-2. **Full Disk Access**: Full disk access permission is required to update or delete DMG apps, especially on macOS 13 and higher.
-
-3. **Bundle ID Verification**: Ensure the app's bundle ID (CFBundleIdentifier) and version are correctly identified for proper installation monitoring.
+2. **Bundle ID Verification**: Ensure the app's bundle ID (CFBundleIdentifier) and version are correctly identified for proper installation monitoring.
 
 ### For PKG Deployments
 
@@ -135,7 +126,7 @@ When vendors offer both DMG and PKG formats for the same application, your choic
 
 1. **DMG for simplicity and uninstall capabilities**: Choose DMG when you need straightforward installation and uninstallation capabilities, with no need for installation customization.
 
-2. **PKG for scripting and customization**: Choose PKG when you need pre/post-installation scripts, custom configuration during installation, or have applications larger than 2GB.
+2. **PKG for scripting and customization**: Choose PKG when you need pre/post-installation scripts, custom configuration during installation.
 
 The tradeoff is clear: DMG offers simpler management with uninstallation capability, while PKG offers more powerful customization through scripting but sacrifices the built-in uninstall capability.
 
