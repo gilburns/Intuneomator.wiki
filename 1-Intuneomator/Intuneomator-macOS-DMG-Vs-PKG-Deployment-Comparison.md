@@ -13,7 +13,6 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 | Uninstall via Intune | Supports uninstallation | Uninstall not supported for unmanaged PKG |
 | File Size Limit in Intune | 8GB | 8GB for unmanaged PKG |
 | Installation Customization | None | Extensive with pre and post scripts |
-| Full Disk Access | Required for updates/deletions | Not required for basic functionality |
 
 ## Key Differences
 
