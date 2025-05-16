@@ -2,6 +2,12 @@
 
 ## Welcome to the Intuneomator wiki!
 
-IntuneBrew is a Swift-based tool that simplifies the process of uploading and managing macOS applications in Microsoft Intune. It automates the entire workflow from downloading apps to uploading them to Intune, complete with proper metadata and logos.
+Intuneomator is a Swift-based tool that simplifies the process managing macOS applications in Microsoft Intune. It helps you automate the entire workflow. 
+
+- Downloading supported apps
+- Verifying authenticity
+- Potentially creating a pkg
+- Uploading them to Intune
+- All complete with proper metadata and logos
 
 <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/Intuneomator-Main.png">  
