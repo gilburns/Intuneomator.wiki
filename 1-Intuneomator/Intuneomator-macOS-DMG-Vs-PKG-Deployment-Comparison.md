@@ -70,7 +70,7 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 
 4. **Default Configuration**: When using the application's default settings is acceptable without customization.
 
-## When to Choose PKG Deployment
+## When to Choose PKG Deployment <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="30">
 
 ### Best Scenarios for PKG
 
