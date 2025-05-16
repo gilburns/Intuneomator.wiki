@@ -1,3 +1,17 @@
+## LOB Error Codes
+macOS app installation may not be successful due to any of the following reasons provided in the table below. To resolve these errors, follow the remediation steps. If the app remains assigned, failed installations are retried at the next agent check-in.  
+
+
+| Error code | Error message | Remediation steps |
+|---------|-----|-----|
+| 0x87D13B67 | The app state is unknown. | Intune cannot determine the install status of the app. The app was not detected after installation. Check detection rules and verify the id and version match correctly. |
+| 0x87D13BA2 | One or more apps contain invalid bundle IDs. | Intune reports that included app identifiers in the package don't match what's on the device. This usually occurs when a macOS package contains multiple app bundles and Intune thinks some are missing or unrecognized. |
+| 0x87D13B66 | The app is managed, but has been removed by the user. | This error means Intune installed the app, but a user or process later uninstalled it. The app is marked as Failed in Intune because it's no longer present on the device. |
+| 0x87D13B64 | The app install has failed. | A generic installation failure. This can appear for many reasons (signature issues, compatibility problems, etc.) when a Mac fails to install the pushed package. |
+| 0x87D13BA2 | Invalid bundleIDs. | If Intune doesn't find all of those app bundle IDs on the device post-install, it will not mark the deployment as successful. Edit the app in Intune to remove any extra bundle IDs that aren't essential. Intune only needs to track one app from the package to consider it installed. |
+
+
+
 ## PKG Error Codes
 macOS app installation may not be successful due to any of the following reasons provided in the table below. To resolve these errors, follow the remediation steps. If the app remains assigned, failed installations are retried at the next agent check-in.  
 
