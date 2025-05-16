@@ -8,8 +8,8 @@ Intuneomator Wiki:
 
 1.Intuneomator
 + [FAQ](https://github.com/gilburns/intuneomator/wiki/FAQ)
-+ [<SecondPageName>](https://github.com/gilburns/intuneomator/wiki/Intuneomator-macOS-DMG-vs-PKG-Deployment-Comparison.md)
-+ [<ThirdPageName>](https://github.com/gilburns/intuneomator/wiki/Intuneomator-macOS-LOB-vs-PKG-Deployment-Comparison.md)
++ [DMG vs PKG](https://github.com/gilburns/intuneomator/wiki/Intuneomator-macOS-DMG-vs-PKG-Deployment-Comparison.md)
++ [LOB vs PKG](https://github.com/gilburns/intuneomator/wiki/Intuneomator-macOS-LOB-vs-PKG-Deployment-Comparison.md)
   
 2.Intune Basics
 + [Understanding macOS Deployment](https://github.com/gilburns/intuneomator/wiki/Intune-macOS-Deployment)
