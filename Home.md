@@ -10,5 +10,5 @@ Intuneomator is a Swift-based tool that simplifies the process managing macOS ap
 - Uploading the software to Intune
 - All complete with proper metadata and logos
 
-### Main managemt application window:  
+#### Main managemt application window:  
 <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/Intuneomator-Main.png">  
