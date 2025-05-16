@@ -1,4 +1,4 @@
-## LOB Error Codes ![](../graphics/DMG.png =250x250)
+## LOB Error Codes ![](https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png =250x250)
 macOS app installation may not be successful due to any of the following reasons provided in the table below. To resolve these errors, follow the remediation steps. If the app remains assigned, failed installations are retried at the next agent check-in.  
 
 
