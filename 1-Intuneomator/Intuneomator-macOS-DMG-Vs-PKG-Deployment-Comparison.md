@@ -23,7 +23,7 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 - Minimal system interaction beyond the file copy
 - No installation scripting capability
 
-**PKG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20"> **PKG Deployment**:
 - Runs an installer that can perform multiple operations
 - Can execute pre and post-installation scripts
 - Provides more structured and controlled installation process
@@ -34,7 +34,7 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 - No built-in scripting capabilities
 - Cannot perform additional actions beyond copying the application
 
-**PKG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20"> **PKG Deployment**:
 - Supports pre-installation scripts (must have exit code 0 for installation to proceed)
 - Supports post-installation scripts for configuration and setup
 - Can perform system modifications, create additional files, or configure settings
@@ -45,7 +45,7 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 - Supports uninstallation through Intune
 - Can be assigned the "Uninstall" action to remove the application
 
-**PKG Deployment (Unmanaged)**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20"> **PKG Deployment (Unmanaged)**:
 - Does not support direct uninstallation through Intune
 - Requires manual removal or deployment of a separate uninstallation script
 - Applications remain on the device even after MDM profile removal
@@ -55,7 +55,7 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> **DMG Deployment**:
 - Supports up to 8GB for DMG files
 
-**PKG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20"> **PKG Deployment**:
 - Supports up to 8GB for unmanaged PKG files
 
 ## When to Choose DMG Deployment <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="30">
