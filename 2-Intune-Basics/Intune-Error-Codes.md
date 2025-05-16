@@ -1,4 +1,4 @@
-## LOB Error Codes <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/LOB.png" width="30">
+## LOB Error Codes <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/LOB.png" width="36">
 macOS app installation may not be successful due to any of the following reasons provided in the table below. To resolve these errors, follow the remediation steps. If the app remains assigned, failed installations are retried at the next agent check-in.  
 
 
@@ -12,7 +12,7 @@ macOS app installation may not be successful due to any of the following reasons
 
 
 
-## PKG Error Codes
+## PKG Error Codes <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="36">
 macOS app installation may not be successful due to any of the following reasons provided in the table below. To resolve these errors, follow the remediation steps. If the app remains assigned, failed installations are retried at the next agent check-in.  
 
 
@@ -27,7 +27,7 @@ Note that post-install script failure isn't reported. A successful app installat
 
 
 
-## DMG Error Codes
+## DMG Error Codes <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="36">
 macOS app installation may not be successful due to any of the following reasons provided in the table below. To resolve these errors, follow the remediation steps. If the app remains assigned, failed installations are retried at the next agent check-in.  
 
 
