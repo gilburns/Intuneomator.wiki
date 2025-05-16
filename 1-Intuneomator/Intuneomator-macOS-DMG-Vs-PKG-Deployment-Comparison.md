@@ -123,9 +123,9 @@ When a vendor offers both formats and the application will be installed to the /
 
 When vendors offer both DMG and PKG formats for the same application, your choice should primarily be based on:
 
-1. **DMG for simplicity and uninstall capabilities**: Choose DMG when you need straightforward installation and uninstallation capabilities, with no need for installation customization.
+1. <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> **DMG for simplicity and uninstall capabilities**: Choose DMG when you need straightforward installation and uninstallation capabilities, with no need for installation customization.
 
-2. **PKG for scripting and customization**: Choose PKG when you need pre/post-installation scripts, custom configuration during installation.
+2. <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20"> **PKG for scripting and customization**: Choose PKG when you need pre/post-installation scripts, custom configuration during installation.
 
 The tradeoff is clear: DMG offers simpler management with uninstallation capability, while PKG offers more powerful customization through scripting but sacrifices the built-in uninstall capability.
 
