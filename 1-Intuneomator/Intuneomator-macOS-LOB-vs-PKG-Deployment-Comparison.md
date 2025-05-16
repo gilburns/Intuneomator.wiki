@@ -6,7 +6,7 @@ While both Line of Business (LOB) and macOS app (PKG) deployment types in Micros
 
 ## Quick Comparison
 
-| Feature | Line of Business (LOB) <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/LOB.png" width="20"> | macOS app (PKG) <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/pkg.png" width="20"> |
+| Feature | Line of Business (LOB) <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/LOB.png" width="20"> | macOS app (PKG) <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20"> |
 |---------|------------------------|-----------------|
 | Type | Managed | Unmanaged |
 | App Signing | Requires Developer ID Installer certificate | No signing requirement |
