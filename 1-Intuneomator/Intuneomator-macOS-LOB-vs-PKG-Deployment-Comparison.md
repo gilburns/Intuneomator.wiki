@@ -6,7 +6,7 @@ While both Line of Business (LOB) and macOS app (PKG) deployment types in Micros
 
 ## Quick Comparison
 
-| Feature | Line of Business (LOB) | macOS app (PKG) |
+| Feature | Line of Business (LOB) <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/LOB.png" width="20"> | macOS app (PKG) <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/pkg.png" width="20"> |
 |---------|------------------------|-----------------|
 | Type | Managed | Unmanaged |
 | App Signing | Requires Developer ID Installer certificate | No signing requirement |
@@ -18,7 +18,7 @@ While both Line of Business (LOB) and macOS app (PKG) deployment types in Micros
 | File Size Limit | 8GB | 8GB |
 | Complexity | Simpler deployment | Handles complex installation scenarios |
 
-## When to Choose Line of Business (LOB) Deployment
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/LOB.png" width="36"> ## When to Choose Line of Business (LOB) Deployment
 
 ### Advantages of LOB Deployment
 
@@ -38,7 +38,7 @@ While both Line of Business (LOB) and macOS app (PKG) deployment types in Micros
 * Scenarios where remote uninstallation capability is required
 * When working with signed applications from trusted developers
 
-## When to Choose macOS app (PKG) Deployment
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="36"> ## When to Choose macOS app (PKG) Deployment
 
 ### Advantages of PKG Deployment
 
