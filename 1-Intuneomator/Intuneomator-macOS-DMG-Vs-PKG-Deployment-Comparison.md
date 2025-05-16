@@ -18,49 +18,49 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 
 ### 1. Installation Methodology
 
-**DMG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20">**DMG Deployment**:
 - Simple copy operation of the .app file to the /Applications folder
 - Minimal system interaction beyond the file copy
 - No installation scripting capability
 
-**PKG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20">**PKG Deployment**:
 - Runs an installer that can perform multiple operations
 - Can execute pre and post-installation scripts
 - Provides more structured and controlled installation process
 
 ### 2. Script Support
 
-**DMG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20">**DMG Deployment**:
 - No built-in scripting capabilities
 - Cannot perform additional actions beyond copying the application
 
-**PKG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20">**PKG Deployment**:
 - Supports pre-installation scripts (must have exit code 0 for installation to proceed)
 - Supports post-installation scripts for configuration and setup
 - Can perform system modifications, create additional files, or configure settings
 
 ### 3. Uninstall Capabilities
 
-**DMG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20">**DMG Deployment**:
 - Supports uninstallation through Intune
 - Can be assigned the "Uninstall" action to remove the application
 
-**PKG Deployment (Unmanaged)**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20">**PKG Deployment (Unmanaged)**:
 - Does not support direct uninstallation through Intune
 - Requires manual removal or deployment of a separate uninstallation script
 - Applications remain on the device even after MDM profile removal
 
 ### 4. Size Limitations (Same for both types)
 
-**DMG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20">**DMG Deployment**:
 - Supports up to 8GB for DMG files
 
-**PKG Deployment**:
+<img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20">**PKG Deployment**:
 - Supports up to 8GB for unmanaged PKG files
 
 ## When to Choose DMG Deployment
 
-### Best Scenarios for DMG
+### Best Scenarios for DMG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="30">
 
 1. **Simple Application Management**: When you need straightforward installation and removal capabilities.
 
@@ -72,7 +72,7 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 
 ## When to Choose PKG Deployment
 
-### Best Scenarios for PKG
+### Best Scenarios for PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20">
 
 1. **Installation Customization**: When you need to run scripts that configure the application during installation.
 
