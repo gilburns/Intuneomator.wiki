@@ -104,7 +104,7 @@ When a vendor offers both formats and the application will be installed to the /
 
 2. **Bundle ID Verification**: Ensure the app's bundle ID (CFBundleIdentifier) and version are correctly identified for proper installation monitoring.
 
-### For PKG Deployments
+### For PKG Deployments <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20">
 
 1. **Script Testing**: If using pre or post-installation scripts, thoroughly test them before deployment.
 
