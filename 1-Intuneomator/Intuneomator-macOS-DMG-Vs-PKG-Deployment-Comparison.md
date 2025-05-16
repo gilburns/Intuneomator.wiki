@@ -6,7 +6,7 @@ When deploying applications to macOS devices through Microsoft Intune, administr
 
 ## Quick Comparison
 
-| Feature | DMG | PKG |
+| Feature | DMG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/DMG.png" width="20"> | PKG <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/PKG.png" width="20"> |
 |---------|-----|-----|
 | Installation Method | Direct copy of .app file to /Applications | Structured installation with potential scripting |
 | Scripting Capabilities | No pre/post-installation scripts | Supports pre/post-installation scripts |
