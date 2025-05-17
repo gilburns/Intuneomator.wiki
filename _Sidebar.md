@@ -4,7 +4,7 @@ Intuneomator Wiki:
 1. Intuneomator
 + [Overview]
 + [Getting Started]
-+ [Installomator 101]
++ [Installomator 101](https://github.com/gilburns/Intuneomator/wiki/Intuneomator-Installomator-Overview)
 + [FAQ](https://github.com/gilburns/intuneomator/wiki/FAQ)
 + [DMG vs PKG](https://github.com/gilburns/Intuneomator/wiki/Intuneomator-macOS-DMG-Vs-PKG-Deployment-Comparison)
 + [LOB vs PKG](https://github.com/gilburns/intuneomator/wiki/Intuneomator-macOS-LOB-vs-PKG-Deployment-Comparison)
