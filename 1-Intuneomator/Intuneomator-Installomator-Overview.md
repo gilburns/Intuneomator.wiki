@@ -1,5 +1,9 @@
 # Installomator
 
+## Connection to Intuneomator:  
+
+To fully understand what Intuneomator is doing, you need to have at least a basic understanding of Installomator too. The "label" files that make up Installomator, also make up the basis for Intuneomator.
+
 ## What is Installomator?
 
 [Installomator](https://github.com/Installomator/Installomator/) is a powerful bash script designed for macOS administrators that simplifies the installation and updating of third-party software on Mac computers. Often described as "the one installer script to rule them all," it provides a streamlined method for deploying and managing software in enterprise environments.
