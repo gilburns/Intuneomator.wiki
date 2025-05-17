@@ -23,7 +23,7 @@ Intuneomator is a Swift-based tool that simplifies the process managing macOS ap
 <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/Intuneomator-Main.png">  
 
 
-Requirements:
+## Requirements:
 
 - macOS 13 or newer
 - Apple Silicon based Mac (MacMini is ideal)
