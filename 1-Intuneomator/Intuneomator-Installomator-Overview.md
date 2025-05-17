@@ -34,7 +34,7 @@ The label system is designed for community collaboration:
 
 - Contributors can create and submit new labels without needing to understand the entire codebase
 - Pull requests for new applications or updates to existing labels are welcomed and reviewed by the core team
-- The project has grown from supporting a handful of applications to over 300 labels thanks to community efforts
+- The project has grown from supporting a handful of applications to over 900 labels thanks to community efforts
 
 The Installomator community maintains an active presence in the #installomator channel in the MacAdmins.org Slack, where admins can get support, share tips, and coordinate development efforts.
 
