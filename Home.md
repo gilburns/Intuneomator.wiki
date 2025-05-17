@@ -8,11 +8,12 @@ Intuneomator is a Swift-based tool that simplifies the process managing macOS ap
 - Verifying authenticity (Developer ID comparison)
 - Potentially creating a pkg (A PKG offers the ability to include scripts)
 - Uploading the software to Intune
-- All complete with proper metadata and icons  
+- All complete with all proper metadata and icons  
+  
   Including assignment of:
   - Categories
   - Entra ID Groups
-  - Device Filers (Where available)
+  - Device Filters (where available)
   - Description
   - Icons
   - Etc…
