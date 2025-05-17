@@ -2,7 +2,7 @@
 
 ## Connection to Intuneomator:  
 
-To fully understand what Intuneomator is doing, you need to have at least a basic understanding of Installomator too. The "label" files that make up Installomator, also make up the basis for Intuneomator.
+To fully understand what Intuneomator is doing, you need to have at least a basic understanding of Installomator too. The "label" files that make up Installomator, also make up the basis for Intuneomator.  
 
 ## What is Installomator?
 
@@ -16,7 +16,7 @@ At the heart of Installomator is its label-based architecture:
 
 ### What are Labels?
 
-Labels are modular code fragments that define how to download, verify, and install a specific application. Each label contains:
+Labels are modular zsh code fragments that define how to download, verify, and install a specific application. Each label contains:
 
 - **Download URL**: Direct link or logic to find the latest version
 - **Expected Team ID**: Apple Developer ID for verification
