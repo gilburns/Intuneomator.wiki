@@ -24,7 +24,7 @@ Labels are modular code fragments that define how to download, verify, and insta
 
 Instead of maintaining one massive script, Installomator uses a modular approach:
 
-1. Individual label files are stored in the `fragments` directory
+1. Individual label files are stored in the [`fragments`](https://github.com/Installomator/Installomator/tree/main/fragments/labels) directory
 2. During build time, these fragments are assembled into the complete `Installomator.sh` script
 3. This approach makes maintenance, contributions, and updates much more manageable
 
