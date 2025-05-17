@@ -2,7 +2,7 @@
 
 ## What is Installomator?
 
-Installomator is a powerful bash script designed for macOS administrators that simplifies the installation and updating of third-party software on Mac computers. Often described as "the one installer script to rule them all," it provides a streamlined method for deploying and managing software in enterprise environments.
+[Installomator](https://github.com/Installomator/Installomator/) is a powerful bash script designed for macOS administrators that simplifies the installation and updating of third-party software on Mac computers. Often described as "the one installer script to rule them all," it provides a streamlined method for deploying and managing software in enterprise environments.
 
 Launched in May 2020 by Armin Briegel (scriptingosx), Installomator has grown into a community-driven project with contributions from dozens of Mac administrators worldwide. What started as a solution for Jamf Pro deployments has evolved into a versatile tool that works with various MDM solutions and standalone Mac management.
 
@@ -76,6 +76,6 @@ sudo /usr/local/Installomator/Installomator.sh firefox
 
 ---
 
-Installomator is maintained as an open-source project on GitHub with an active community of contributors. The core team includes Armin Briegel, Isaac Ordonez, Søren Theilgaard, Adam Codega, Trevor Sysock, and Bart Reardon, along with numerous contributions from many others in the Mac admin community. For detailed documentation and the full list of supported applications, visit the [Installomator GitHub repository](https://github.com/Installomator/Installomator).
+Installomator is maintained as an open-source project on GitHub with an active community of contributors. The core team includes [Armin Briegel](https://github.com/scriptingosx), [Isaac Ordonez](https://github.com/isaacatmann), [Søren Theilgaard](https://github.com/Theile), [Adam Codega](https://github.com/acodega), [Trevor Sysock](https://github.com/bigmacadmin), and [Bart Reardon](https://github.com/bartreardon), along with numerous [contributions](https://github.com/Installomator/Installomator/graphs/contributors) from many others in the Mac admin community. For detailed documentation and the full list of supported applications, visit the [Installomator GitHub repository](https://github.com/Installomator/Installomator).
 
 To stay up-to-date with the latest developments or get help with Installomator, join the #installomator channel in the [MacAdmins.org Slack](https://macadmins.org).
