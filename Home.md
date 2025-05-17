@@ -2,14 +2,21 @@
 
 ## Welcome to the Intuneomator wiki!
 
-Intuneomator is a Swift-based tool that simplifies the process managing macOS applications in Microsoft Intune. It helps you automate the entire workflow using the download technology from the [Installomator](https://github.com/installomator/installomator) Project.
+Intuneomator is a Swift-based tool that simplifies the process managing macOS applications in Microsoft Intune. It helps you automate the entire workflow using the download methodology from the [Installomator](https://github.com/installomator/installomator) Project.
 
-- Downloading supported apps
-- Verifying authenticity
-- Potentially creating a pkg
+- Downloading supported apps (Currently over 900 apps)
+- Verifying authenticity (Developer ID comparison)
+- Potentially creating a pkg (A PKG offers the ability to include scripts)
 - Uploading the software to Intune
-- All complete with proper metadata and logos
-  
+- All complete with proper metadata and icons
+  Including assignment of:
+  - Categories
+  - Entra ID Groups
+  - Device Filers (Where available)
+  - Description
+  - Icons
+  - Etc…
+
   
 #### Main managemt application window:  
 <img src="https://github.com/gilburns/Intuneomator/wiki/graphics/Intuneomator-Main.png">  
