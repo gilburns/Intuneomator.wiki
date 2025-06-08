@@ -9,6 +9,7 @@ This guide walks you through the complete initial setup of Intuneomator, from in
 
 ### System Requirements
 - **macOS**: 14.6 (Sonoma) or later
+- **Arm64**: Apple Silicon M1 or greater
 - **Xcode**: 16.2+ (for development/building)
 - **Memory**: 8GB RAM minimum, 16GB recommended
 - **Storage**: 5GB free space for app and automation data.
