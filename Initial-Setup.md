@@ -58,8 +58,6 @@ macOS will require several permissions for Intuneomator to function properly:
 ![Security Permissions](images/security-permissions.png)
 
 **Required Permissions:**
-- **Full Disk Access**: Read/write automation files
-- **Accessibility**: UI automation features
 - **Network**: Connect to Intune services
 - **Files and Folders**: Access to automation directories
 
@@ -175,19 +173,30 @@ Intuneomator creates the following directory structure:
 
 ```
 /Library/Application Support/Intuneomator/
-├── ManagedTitles/              # Individual app automations
-│   └── labelname_GUID/         # Each app gets its own folder
-│       ├── labelname.plist     # App configuration
-│       ├── labelname.png       # App icon
-│       ├── metadata.json       # Deployment metadata
-│       └── scripts/            # Custom scripts
-├── Cache/                      # Temporary downloads
-├── Logs/                       # Application logs
-│   ├── application.log         # GUI application logs
-│   └── system.log             # XPC service logs
-└── Settings/                   # Configuration files
-    ├── authentication.plist    # Auth configuration
-    └── preferences.plist       # App preferences
+├── Cache/                      # Temporary downloads and recent cached versions
+│   └── labelname/              # Each label gets its own folder
+│       └── 1.0/                # Version folder
+│           └── App.dmg/pkg     # Version installation file
+│
+├── Installomator/              # Installomator Labels
+│   ├── Custom/                 # Custom local labels
+│   └── Labels/                 # Synced with the main branch GitHub repo
+│
+├── IntuneomatorService         # Intuneomator Service
+├── IntuneomatorService.plist   # Configuration file for Intuneomator Service
+├── IntuneomatorUpdater         # Update service for Intuneomator Service
+│
+└── ManagedTitles/              # Individual app automations
+    └── labelname_GUID/         # Each automation gets its own directory
+        ├── labelname.plist     # App configuration
+        ├── labelname.png       # App icon
+        ├── labelname.sh        # Installomator label for this automation
+        ├── assignments.json    # Deployment Entra ID group assignments
+        ├── metadata.json       # Deployment Intune metadata
+        ├── preinstall.sh       # Preinstall for PKG type deployments
+        └── postinstall.sh      # Postinstall for PKG type deployments
+
+
 ```
 
 ## 🧪 Test Connection
