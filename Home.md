@@ -6,35 +6,35 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 
 ### Getting Started
 - [Initial Setup](Initial-Setup.md) - First-time configuration and authentication
-- [Creating Your First Automation](Creating-Your-First-Automation.md) - Step-by-step automation setup
+- [Creating Your First Automation](Creating-Your-First-Automation) - Step-by-step automation setup
 
 ### User Interface Guides
-- [Main Window](Main-Window.md) - Overview of the primary interface
-- [App Edit Interface](App-Edit-Interface.md) - Configuring individual app automations
-- [Settings & Configuration](Settings-Configuration.md) - Global application settings
-- [Certificate Management](Certificate-Management.md) - Setting up authentication certificates
+- [Main Window](Main-Window) - Overview of the primary interface
+- [App Edit Interface](App-Edit-Interface) - Configuring individual app automations
+- [Settings & Configuration](Settings-Configuration) - Global application settings
+- [Certificate Management](Certificate-Management) - Setting up authentication certificates
 
 ### Advanced Features
-- [Script Management](Script-Management.md) - Pre/post installation scripts
-- [Group Assignments](Group-Assignments.md) - Targeting specific user/device groups
-- [Schedule Editor](Schedule-Editor.md) - Automating execution timing
-- [Statistics & Monitoring](Statistics-Monitoring.md) - Tracking usage and performance
+- [Script Management](Script-Management) - Pre/post installation scripts
+- [Group Assignments](Group-Assignments) - Targeting specific user/device groups
+- [Schedule Editor](Schedule-Editor) - Automating execution timing
+- [Statistics & Monitoring](Statistics-Monitoring) - Tracking usage and performance
 
 ### Troubleshooting
-- [Common Issues](Common-Issues.md) - Solutions to frequent problems
-- [Log Analysis](Log-Analysis.md) - Understanding system logs
-- [Permission Problems](Permission-Problems.md) - Resolving authentication issues
+- [Common Issues](Common-Issues) - Solutions to frequent problems
+- [Log Analysis](Log-Analysis) - Understanding system logs
+- [Permission Problems](Permission-Problems) - Resolving authentication issues
 
 ### Architecture & Development
-- [System Architecture](System-Architecture.md) - How Intuneomator works
-- [XPC Service Communication](XPC-Service-Communication.md) - Inter-process communication
-- [File Structure](File-Structure.md) - Understanding the app's file organization
+- [System Architecture](System-Architecture) - How Intuneomator works
+- [XPC Service Communication](XPC-Service-Communication) - Inter-process communication
+- [File Structure](File-Structure) - Understanding the app's file organization
 
 ## 🚀 Quick Start
 
-1. **[Initial Setup](Initial-Setup.md)** - Configure authentication and basic settings
-2. **[Creating Your First Automation](Creating-Your-First-Automation.md)** - Set up your first app automation
-3. **[Main Window](Main-Window.md)** - Learn the primary interface
+1. **[Initial Setup](Initial-Setup)** - Configure authentication and basic settings
+2. **[Creating Your First Automation](Creating-Your-First-Automation)** - Set up your first app automation
+3. **[Main Window](Main-Window)** - Learn the primary interface
 
 ## 💡 Key Features
 
