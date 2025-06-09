@@ -114,8 +114,8 @@ During data loading:
 - **Settings** (`⌘+,`): Open [Settings & Configuration](Settings-Configuration.md)
 
 ### Tools Menu
-- **Certificate Generator**: Open [Certificate Management](Certificate-Management.md)
-- **Schedule Editor**: Configure [automation timing](Schedule-Editor.md)
+- **Certificate Generator**: Open [Certificate Management](Certificate-Generation.md)
+- **Schedule Editor**: Configure [automation timing](Daemon-Scheduling.md)
 - **Statistics**: View [usage analytics](Statistics-Monitoring.md)
 - **Discovered Apps**: Browse Intune tenant apps
 
