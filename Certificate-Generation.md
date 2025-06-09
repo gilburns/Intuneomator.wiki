@@ -26,8 +26,6 @@ The built-in certificate generator is perfect for:
 - **Self-Service Setup**: IT administrators who want to complete setup independently
 - **Quick Replacements**: Generate new certificates when existing ones expire
 
-![Certificate Use Cases](images/certificate-use-cases.png)
-
 ## Accessing the Certificate Generator
 
 The Certificate Generator can be accessed in two ways:
