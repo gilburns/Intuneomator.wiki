@@ -235,7 +235,6 @@ Test the end-user experience:
 - Detection rules confirm installation
 
 ### Troubleshooting First Installation
-![Installation Troubleshooting](images/installation-troubleshooting.png)
 
 **Common Issues:**
 
