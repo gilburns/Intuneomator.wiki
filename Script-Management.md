@@ -1,6 +1,6 @@
 # Script Management
 
-Scripts in Intune provides powerful automation capabilities through pre-installation, and post-installation. This feature is available for PKG deployment type applications and integrates seamlessly with Intune's script execution framework.
+Scripts in Intune provide powerful automation capabilities through pre-installation, and post-installation. This feature is available for PKG deployment type applications and integrates seamlessly with Intune's script execution framework.
 
 ![Script Management Overview](images/script-management-overview.png)
 *Script Management interface showing all script types and configuration options*
@@ -40,7 +40,7 @@ Execute after successful application installation.
 **Execution Context:**
 - **System**: Run with elevated privileges  
 - **Timing**: After main installer completes successfully
-- **Success**: Irrespective of the post-install script run status, an installed app reports its installation status as "success
+- **Success**: Irrespective of the post-install script run status, an installed app reports its installation status as "success"
 
 ## 🛠️ Script Import Interface
 
@@ -57,7 +57,7 @@ Execute after successful application installation.
 - **Python** (`.py`): For complex logic, (you need to provide the runtime)
 - **AppleScript** (`.scpt`): macOS-specific automation
 - **JavaScript** (`.js`): Cross-platform scripting
-- **PowerShell** (.ps1): Needs to be installed on macOS devices before using.
+- **PowerShell** (.ps1): Needs to be installed on macOS devices before using
 
 ## 📁 File Management
 
@@ -77,7 +77,7 @@ Scripts are imported and saved in the correct location when you save the tabbed 
 - **Script Library**: Community-maintained scripts
 - **Previous Versions**: Restore from backups
 
-## 🔧 Advanced Features (Still on the to-do-list.)
+## 🔧 Advanced Features (Still on the to-do list)
 (Not implemented yet)
 
 ### Variable Substitution
