@@ -81,7 +81,7 @@ In Intuneomator's main table, look for applications showing:
 ### Technical Process
 When you select Universal PKG creation, Intuneomator:
 
-1. **Downloads Both Versions**: Retrieves separate ARM64 and Intel application packages
+1. **Downloads Both Versions**: Retrieves separate ARM64 and Intel application binaries
 2. **Validates Compatibility**: Ensures both versions have:
    - Identical bundle identifiers
    - Matching version numbers
