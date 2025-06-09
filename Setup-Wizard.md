@@ -1,5 +1,4 @@
 # Setup Wizard
-
 ![Setup Wizard Overview](images/setup-wizard-overview.png)
 
 The Intuneomator Setup Wizard is a guided first-run experience that appears when launching the application for the first time. This wizard walks users through the essential configuration steps required to connect Intuneomator to Microsoft Entra ID (Azure AD) and Intune services.
@@ -49,9 +48,8 @@ The Setup Wizard consists of **5 main steps** that guide users through the compl
   - **Save Instructions** - Exports instructions as PDF file to user-selected location
   - **Next** button - Always enabled, proceeds to next step
 - **Features**:
-  - Syntax-highlighted code blocks for PowerShell/CLI commands
+  - Syntax-highlighted code blocks for CLI commands
   - External links open in system browser automatically
-  - Apple system fonts for native macOS appearance
 - **Requirements**: None - this is an instructional step
 - **Navigation**: Can proceed immediately after reviewing instructions
 
@@ -74,7 +72,10 @@ The Setup Wizard consists of **5 main steps** that guide users through the compl
     2. Enter certificate passphrase in secure dialog
     3. Certificate imported and stored in system keychain
   - **Validation**: Step completed when certificate successfully imported
+
+	**Import Dialog**:
   ![Certificate Import Dialog](images/certificate-import-dialog.png)
+	**Passphrase Dialog**:
   ![Certificate Passphrase Dialog](images/certificate-passphrase-dialog.png)
 
   #### Client Secret Authentication
@@ -86,7 +87,10 @@ The Setup Wizard consists of **5 main steps** that guide users through the compl
     2. Secret validated for non-empty content
     3. Optional expiration date notification setup
   - **Validation**: Step completed when secret successfully stored
+
+	  **Secret Key Input Dialog**:
   ![Client Secret Input Dialog](images/client-secret-input-dialog.png)
+	  **Success with optional notification for expiration**:
   ![Secret Expiration Date Picker](images/secret-expiration-dialog.png)
 
 - **Requirements**: Must configure at least one authentication method
@@ -106,7 +110,7 @@ The Setup Wizard consists of **5 main steps** that guide users through the compl
 - **Validation Process**:
   1. Combines authentication method (from Step 3) with IDs (from Step 4)
   2. Attempts Microsoft Graph API authentication
-  3. Verifies required permissions (`DeviceManagementApps.ReadWrite.All`)
+  3. Verifies required permissions
   4. Displays detailed success/failure feedback
 - **Requirements**: Both Tenant ID and Application ID must be provided for validation
 - **Navigation**: Can proceed regardless of validation results (validation is optional)
@@ -131,6 +135,7 @@ The Setup Wizard consists of **5 main steps** that guide users through the compl
   - Settings persist immediately when changed
 - **Requirements**: None - Teams notifications are completely optional
 - **Navigation**: "Finish" button always enabled (this is the final step)
+- **Additional Notifications**: There are additional notification options that you can configure in the settings after the base configuration is enabled during the setup process
 
 ## Wizard Completion & Transition
 
