@@ -69,26 +69,18 @@ The interface is organized into several tabs, each handling specific aspects of 
 ## 💾 Save and Validation
 
 ### Validation Checks
-Before saving, the interface validates:
+Before saving, the interface validates and highlights modified attributes:
 
 ![Validation Messages](images/validation-messages.png)
 
 - **Required Fields**: All mandatory information present
 - **File Existence**: Required files are available
-- **Script Syntax**: Valid script code by length and starting #!
+- **Script Syntax**: Valid script code by length and starting #! and max length
 
 ### Save Process
 1. **Validate Configuration**: Check all settings
 2. **Generate Metadata**: Create deployment files
 3. **Notify Main Window**: Update table display
-
-### Error Handling
-![Error Handling](images/error-handling.png)
-
-- **Field-Level Errors**: Highlight specific issues
-- **Tab Indicators**: Show which tabs have problems
-- **Error Messages**: Clear descriptions of issues
-- **Suggested Fixes**: Actionable resolution steps
 
 ## 🎛️ Interface Controls
 
