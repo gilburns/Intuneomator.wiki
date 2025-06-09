@@ -4,7 +4,7 @@ Custom Labels provide a powerful way to extend Intuneomator's capabilities beyon
 
 ## What Are Custom Labels?
 
-Custom Labels are user-created or modified Installomator-compatible label that can take precedence over the standard labels when enabled. They're particularly useful for:
+Custom Labels are user-created or modified Installomator-compatible labels that can take precedence over the standard labels when enabled. They're particularly useful for:
 
 - **Fixing broken labels** that haven't been addressed in the main Installomator repository yet
 - **Company-specific installations** that require custom configuration
@@ -37,10 +37,10 @@ Custom Labels are user-created or modified Installomator-compatible label that c
 
 ### Labels Matching or not Matching Installomator
 1. When a custom label has the EXACT same file name as the Installomator equivalent, you can toggle between them in the Edit panel in Intuneomator
-![[images/custom-label.gif]]
+![](images/custom-label.gif)
 
 2. Labels that do not match any Installomator labels and only exist as Custom can also be used. You cannot toggle these
-![[images/custom-only-label.png]]
+![](images/custom-only-label.png)
 
 ## Creating Custom Labels
 
@@ -93,10 +93,10 @@ labelname)
 
 1. **Identifying Custom Labels in the Label Panel**:
    - Icon for "custom" vs "installomator"
-	![[images/label-panel-custom-vs-standard.png]]
+	![](images/label-panel-custom-vs-standard.png)
 
 Icon for custom only label
-	![[images/label-panel-custom-only-label.png]]
+	![](images/label-panel-custom-only-label.png)
 
 ### Via Command Line
 
