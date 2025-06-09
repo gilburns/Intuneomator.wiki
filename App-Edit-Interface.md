@@ -137,11 +137,11 @@ Before saving, the interface validates:
 ### Certificate Integration
 - **Code Signing**: Configure signing certificates
 - **Authentication**: Intune service authentication
-- **Certificate Management**: Link to [Certificate Management](Certificate-Management.md)
+- **Certificate Management**: Link to [Certificate Management](Certificate-Generation.md)
 
 ### Scheduling Integration
 - **Automation Timing**: When to run deployments
-- **Schedule Configuration**: Link to [Schedule Editor](Schedule-Editor.md)
+- **Schedule Configuration**: Link to [Schedule Editor](Daemon-Scheduling.md)
 - **Execution Context**: Automated vs manual runs
 
 ## 🔗 Related Pages
