@@ -81,7 +81,6 @@ Scripts are imported and saved in the correct location when you save the tabbed 
 (Not implemented yet)
 
 ### Variable Substitution
-![Variable Substitution](images/variable-substitution.png)
 
 **Built-in Variables:**
 ```bash
