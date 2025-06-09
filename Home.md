@@ -30,7 +30,6 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 
 ### Architecture & Development
 - [System Architecture](System-Architecture) - How Intuneomator works
-- [XPC Service Communication](XPC-Service-Communication) - Inter-process communication
 - [File Structure](File-Structure) - Understanding the app's file organization
 
 ## 🚀 Quick Start
