@@ -9,16 +9,19 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 - [Creating Your First Automation](Creating-Your-First-Automation) - Step-by-step automation setup
 
 ### User Interface Guides
+- [Setup Wizard](Setup-Wizard) - Helpful guide for setting up Intuneomator
 - [Main Window](Main-Window) - Overview of the primary interface
 - [App Edit Interface](App-Edit-Interface) - Configuring individual app automations
 - [Settings & Configuration](Settings-Configuration) - Global application settings
-- [Certificate Management](Certificate-Management) - Setting up authentication certificates
+- [Certificate Management](Certificate-Generation) - Setting up authentication certificates
 
 ### Advanced Features
 - [Script Management](Script-Management) - Pre/post installation scripts
 - [Group Assignments](Group-Assignments) - Targeting specific user/device groups
-- [Schedule Editor](Schedule-Editor) - Automating execution timing
-- [Statistics & Monitoring](Statistics-Monitoring) - Tracking usage and performance
+- [Daemon Scheduling](Daemon-Scheduling) - Automating execution timing
+- [Application Discovery](App-Discovery-and-Device-Analysis) - Discover application usage in your environment
+- [Custom Labels](Custom-Labels) - Extend Intuneomator’s automation to fit your needs
+- [Universal Packages](Universal-PKG-Creation) - Combine separate app architectures into one deployment 
 
 ### Troubleshooting
 - [Common Issues](Common-Issues) - Solutions to frequent problems
@@ -56,7 +59,7 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 
 - [Installomator Project](https://github.com/Installomator/Installomator)
 - [Microsoft Graph API Documentation](https://docs.microsoft.com/en-us/graph/)
-- [Intune App Deployment Guide](https://docs.microsoft.com/en-us/mem/intune/apps/)
+- [Intune Mac Deployment Guide](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/deployment-guide-platform-macos)
 
 ---
 
