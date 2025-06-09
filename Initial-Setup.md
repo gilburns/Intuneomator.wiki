@@ -133,9 +133,7 @@ Choose one of two authentication methods:
    - Select "Client secret authentication"
    - Enter Tenant ID, Client ID, and Client Secret
    - Optionally enter the expiration date of the Client Secret to be notified.
-
 ![Authentication Configuration](images/authentication-config.png)
-
 ## ⚙️ Configuration
 
 ### Basic Settings
@@ -199,9 +197,7 @@ Intuneomator creates the following directory structure:
 
 ### Verify Authentication
 Test your authentication setup:
-
 ![Test Connection](images/test-connection.png)
-
 1. **Open Settings → Authentication**
 2. **Click "Test Connection"**
 3. **Verify Results**:
