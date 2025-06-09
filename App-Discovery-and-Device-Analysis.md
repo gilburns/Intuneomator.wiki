@@ -24,9 +24,7 @@ The App Discovery system consists of two primary view controllers that work toge
 
 ### DiscoveredAppsViewController
 **Purpose**: Main interface for discovering and analyzing detected applications
-
 ![Discovered Apps Interface](images/discovered-apps-interface.png)
-
 **Key Features**:
 - Fetches live application data from Microsoft Intune
 - Matches applications with available Installomator labels
@@ -311,8 +309,6 @@ The App Discovery system seamlessly integrates with Intuneomator's main workflow
 
 ### User Experience Flow
 
-![User Experience Flow](images/user-experience-flow.png)
-
 #### Typical Usage Scenarios
 
 **New Environment Setup**:
@@ -331,8 +327,6 @@ The App Discovery system seamlessly integrates with Intuneomator's main workflow
 ## Best Practices
 
 ### Discovery Strategy
-
-![Discovery Best Practices](images/discovery-best-practices.png)
 
 #### Effective Discovery Workflows
 
