@@ -33,7 +33,7 @@ This guide walks you through the complete initial setup of Intuneomator, from in
 
 ### Download and Install
 1. **Download Latest Release**
-   - Visit the [Releases page](https://github.com/yourusername/Intuneomator/releases)
+   - Visit the [Releases page](https://github.com/gilburns/Intuneomator/releases)
    - Download the latest `.pkg` file
    - Verify the digital signature (Developer Team ID: G4MQ57TVLE)
 
@@ -65,7 +65,7 @@ Create an app registration in Azure AD for API access:
    - Click "New registration"
    - Name: "Intuneomator API Access" (or similar)
    - Supported account types: "Accounts in this organizational directory only"
-   - Redirect URI: Leave blank. Not necessary.
+   - Redirect URI: Leave blank (not necessary).
    - Click 'Register' to create the registration
 
 2. **Configure API Permissions**
