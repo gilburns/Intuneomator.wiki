@@ -136,7 +136,8 @@ The certificate generator creates several files for you:
 ![Generated Files](images/generated-files.png)
 **Files Created** (using "MyCert" as example name):
 - `MyCert_certificate.crt` - Your public certificate
-- `MyCert_certificate.pfx` - Combined certificate for import (password-protected)- `MyCert_private.key` - Your private key (keep secure!)
+- `MyCert_certificate.pfx` - Combined certificate for import (password-protected)
+- `MyCert_private.key` - Your private key (keep secure!)
 - `MyCert_request.csr` - Certificate signing request (for reference)
 - `MyCert_thumbprint.txt` - Certificate thumbprint for Azure configuration
 
@@ -209,7 +210,7 @@ The thumbprint is a unique identifier for your certificate:
 - **Complexity**: Use a mix of letters, numbers, and symbols
 - **Length**: At least 12 characters for good security
 - **Uniqueness**: Don't reuse passwords from other systems
-- **Storage**: Use a password manager if needed (I love 1Password for this.)
+- **Storage**: Use a password manager if needed
 
 #### **Regular Rotation**
 - **Monitor Expiration**: Generated certificates last 365 days
