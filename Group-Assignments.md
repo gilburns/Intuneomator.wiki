@@ -206,7 +206,7 @@ Groups with membership based on attributes and rules. These can be slow to proce
 3. **Validate Permissions**: Ensure sufficient installation rights
 4. **Test Network Connectivity**: Verify download capability
 5. **Review Device Requirements**: Confirm compatibility
-6. **Check Installation Logs**: Analyze failure details
+6. Check Installation Logs: Analyze failure details
 	1. DMG and PKG logs will be here: `/Library/Logs/Microsoft/Intune`
 	2. LOB install logs will be part of the standard install logs: `/private/var/log/install.log`
 
