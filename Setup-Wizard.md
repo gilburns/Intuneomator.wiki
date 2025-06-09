@@ -53,8 +53,6 @@ The Setup Wizard consists of **5 main steps** that guide users through the compl
 - **Requirements**: None - this is an instructional step
 - **Navigation**: Can proceed immediately after reviewing instructions
 
-![Instructions with Syntax Highlighting](images/instructions-syntax-highlighting.png)
-
 ### Step 3: Authentication Method Selection
 **Purpose**: Choose and configure the authentication method for Microsoft Graph API access
 ![Step 3: Authentication Method Selection](images/step3-authentication.png)
