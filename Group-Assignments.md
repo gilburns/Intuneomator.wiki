@@ -237,7 +237,7 @@ Groups with membership based on attributes and rules. These can be slow to proce
 
 - [App Edit Interface](App-Edit-Interface.md) - Basic assignment configuration
 - [Script Management](Script-Management.md) - Group-specific script execution
-- [Schedule Editor](Schedule-Editor.md) - Timing assignment deployments
+- [Schedule Editor](Daemon-Scheduling.md) - Timing assignment deployments
 - [Common Issues](Common-Issues.md) - Troubleshooting assignment problems
 
 ---
