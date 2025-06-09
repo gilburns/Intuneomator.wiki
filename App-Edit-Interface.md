@@ -41,7 +41,7 @@ The interface is organized into several tabs, each handling specific aspects of 
 
 **Detection Configuration**
 - **Bundle Identifier**: For app bundle detection
-- **Ignore Version**: If ignored, then any installed version satisfies the detection
+- **Ignore Version**: If ignored, any installed version satisfies the detection
 ### 2. Scripts Tab (For PKG type deplyments)
 ![Scripts Tab](images/tab-scripts.png)
 
@@ -55,7 +55,7 @@ The interface is organized into several tabs, each handling specific aspects of 
 - **Purpose**: Configuration and cleanup
 - **Verification**: Ensure proper installation
 - **Logging**: Capture installation results
-- **Error Handling**: Errors from the post install script are currently ignored and success is determined by the pkg installation.
+- **Error Handling**: Errors from the post install script are currently ignored and success is determined by the pkg installation
 
 ### 3. Assignments Tab
 ![Assignments Tab](images/tab-assignments.png)
