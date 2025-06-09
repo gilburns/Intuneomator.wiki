@@ -34,12 +34,11 @@ The Certificate Generator can be accessed in two ways:
 
 ### During Initial Setup
 When going through the Setup Wizard for the first time:
-
 ![Setup Wizard Certificate Access](images/setup-wizard-certificate-access.png)
 
 1. Navigate to **Step 3: Authentication Method Selection**
 2. Select **Certificate-based Authentication**
-3. Click **Generate Certificate** button
+3. Click **Generate a Certificate** button
 4. The Certificate Generator window opens automatically
 
 ### From the Main Application
@@ -182,9 +181,7 @@ The thumbprint is a unique identifier for your certificate:
 4. **Save Changes**: Azure now recognizes your certificate
 
 ### Step 2: Import into Intuneomator
-
 ![Intuneomator Import](images/intuneomator-import.png)
-
 1. **Return to Setup Wizard**: Continue with authentication setup
 2. **Choose Import Certificate**: Select the import option
 3. **Select P12 File**: Choose your generated `.pfx` file
@@ -192,9 +189,7 @@ The thumbprint is a unique identifier for your certificate:
 5. **Complete Import**: Certificate is securely stored for authentication
 
 ### Step 3: Test Authentication
-
 ![Authentication Test](images/authentication-test.png)
-
 - **Validation Step**: Proceed to the validation step in setup
 - **Test Connection**: Verify authentication works with Microsoft Graph
 - **Success Confirmation**: Receive confirmation that setup is complete
@@ -203,8 +198,6 @@ The thumbprint is a unique identifier for your certificate:
 ## Certificate Management Best Practices
 
 ### Security Recommendations
-
-![Security Best Practices](images/security-best-practices.png)
 
 #### **Protect Your Private Key**
 - **Keep Secure**: Never share the `.key` or `.pfx` files
@@ -229,9 +222,6 @@ The thumbprint is a unique identifier for your certificate:
 ### Common Issues and Solutions
 
 ![Troubleshooting Guide](images/troubleshooting-guide.png) 
-  
-<a href="https://www.flaticon.com/free-icons/computer" title="computer icons">Computer icons created by Uniconlabs - Flaticon</a>
-
 #### **Generation Fails**
 
 **Error: "Command failed"**
