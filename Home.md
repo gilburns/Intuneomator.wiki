@@ -43,13 +43,13 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 
 - **Installomator Integration**: Supports 900+ pre-configured application labels
 - **Multiple Deployment Types**: DMG, PKG, and Line of Business (LOB) delivery
-- **Architecture Support**: Universal, ARM64, and Intel  targeting
+- **Architecture Support**: Universal, ARM64, and Intel targeting
 - **PKG Building**: Convert DMG to PKG to utilize the pre/post script functionality
 - **Universal PKG**: Convert two separate apps (ARM and Intel) into a single universal PKG
 - **Automated Scheduling**: Set up recurring automation runs
 - **Script Support**: Pre/post installation scripts for PKG type deployments
 - **Group Targeting**: Precise user and device group assignments
-- **Filters**: Add filters into the targeting with groups for LOB type deployments
+- **Filters**: Add targeting filters with groups for LOB deployments
 - **Multiple Auth types**: Choose between supported authentication types
 	- Certificates
 	- Secret Keys
