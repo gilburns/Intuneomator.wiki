@@ -1,6 +1,6 @@
 # Intuneomator Wiki
 
-Welcome to the Intuneomator documentation! This tool automates the deployment of macOS applications through Microsoft Intune using Installomator labels.
+Welcome to the Intuneomator documentation! This tool automates the deployment of macOS applications through Microsoft Intune using [Installomator](https://github.com/Installomator/Installomator/wiki) labels.
 
 ## 📋 Table of Contents
 
@@ -31,6 +31,7 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 ### Architecture & Development
 - [System Architecture](System-Architecture) - How Intuneomator works
 - [File Structure](File-Structure) - Understanding the app's file organization
+- [Installomator Project](Installomator-Integration) - Understend how Intuneomator uses the labels
 
 ## 🚀 Quick Start
 
