@@ -49,21 +49,21 @@ In Intuneomator's main table, look for applications showing:
 2. Verify the application is a dual arch label and as not already a PKG. (See above)
 3. Double-click the application or select "Edit" from the context menu
 
-![[images/universal-capable-pkg.png]]
+![](images/universal-capable-pkg.png)
 
 ### Step 2: Configure Deployment Settings
 1. In the Edit view, locate the **Deployment Type** dropdown
 2. Select **"PKG (unmanaged package)"** from the dropdown
 3. The Universal PKG option will automatically become available on the **Architecture Type**
 
-![[images/universal-pkg-selection.png]]
+![](images/universal-pkg-selection.png)
 
 ### Step 3: Choose Universal PKG Deployment
 1. In the **Architecture Deployment** dropdown, select **"🪐 Universal PKG"**
 2. This tells Intuneomator to create a single package containing both architectures
 3. Save your configuration changes
 
-![[images/universal-arch-selection.png]]
+![](images/universal-arch-selection.png)
 
 ### Step 4: Process the Application
 1. Ensure your application is in "Ready for automation" status
@@ -74,7 +74,7 @@ In Intuneomator's main table, look for applications showing:
    - Create the universal package
    - Upload to Microsoft Intune
 
-![[images/universal-pkg-intune.png]]
+![](images/universal-pkg-intune.png)
 
 ## How Universal PKGs Work
 
@@ -99,7 +99,7 @@ When an end user runs the Universal PKG:
 - **On Intel Macs**: Automatically installs the x86_64 version
 - **User Experience**: Appears as a standard application installer
 - **No User Choice**: Architecture selection happens transparently
-![[images/universal-pkg-installer.png]]
+![](images/universal-pkg-installer.png)
 ## Managing Universal PKGs
 
 ### In Microsoft Intune
