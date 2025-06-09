@@ -14,7 +14,7 @@ Ensure you've completed the [Initial Setup](Initial-Setup.md):
 - [ ] **Authentication Configured**: Azure AD app registration and credentials set up
 - [ ] **Connection Tested**: Successfully connected to Microsoft Graph API
 - [ ] **Installomator Installed**: This should happen automatically
-- [ ] **Installomator**: You are hopefully familiar with the project and a have basic understanding
+- [ ] **Installomator**: You are hopefully familiar with the project and have basic understanding
 - [ ] **Intune Access**: Can access Microsoft Endpoint Manager admin center
 
 ### Choose Your First App
