@@ -22,8 +22,9 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 - [Application Discovery](App-Discovery-and-Device-Analysis) - Discover application usage in your environment
 - [Custom Labels](Custom-Labels) - Extend Intuneomator’s automation to fit your needs
 - [Universal Packages](Universal-PKG-Creation) - Combine separate app architectures into one deployment 
+- [Teams Notifications](Teams-Notifications-User-Guide): - Stay on top of the automation with comprehensive notifications
 
-### Troubleshooting
+### Troubleshooting (Pages Coming Soon)
 - [Common Issues](Common-Issues) - Solutions to frequent problems
 - [Log Analysis](Log-Analysis) - Understanding system logs
 - [Permission Problems](Permission-Problems) - Resolving authentication issues
