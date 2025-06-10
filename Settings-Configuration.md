@@ -59,6 +59,8 @@ Configure Microsoft Teams webhook notifications for automation events.
 - **Label Updates**: Installomator label refresh notifications
 - **App Updates**: Application version update notifications
 
+See this article for examples of the various notification options: [Teams Notifications](Teams-Notifications-User-Guide)
+
 ## System Preferences
 
 ### Cache Management
