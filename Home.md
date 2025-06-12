@@ -16,6 +16,7 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 - [Certificate Management](Certificate-Generation) - Setting up authentication certificates
 
 ### Advanced Features
+- [Automatic Metadata](Automatic-Metadata-Lookups) - Metadata lookups from [Installomator Metadata](https://github.com/gilburns/Installomator-Metadata) companion project
 - [Script Management](Script-Management) - Pre/post installation scripts
 - [Group Assignments](Group-Assignments) - Targeting specific user/device groups
 - [Daemon Scheduling](Daemon-Scheduling) - Automating execution timing
