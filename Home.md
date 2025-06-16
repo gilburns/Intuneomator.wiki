@@ -25,15 +25,16 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 - [Universal Packages](Universal-PKG-Creation) - Combine separate app architectures into one deployment 
 - [Teams Notifications](Teams-Notifications-User-Guide): - Stay on top of the automation with comprehensive notifications
 
-### Troubleshooting (Pages Coming Soon)
+### Troubleshooting
 - [Common Issues](Common-Issues) - Solutions to frequent problems
-- [Log Analysis](Log-Analysis) - Understanding system logs
+- [Log Guide](Intuneomator-Logging-Guide) - Understanding Intuneomator logs
 - [Permission Problems](Permission-Problems) - Resolving authentication issues
 
 ### Architecture & Development
 - [System Architecture](System-Architecture) - How Intuneomator works
 - [File Structure](File-Structure) - Understanding the app's file organization
 - [Installomator Project](Installomator-Integration) - Understend how Intuneomator uses the labels
+- [To-Do-List](To-Do-List) - Planned features for potential implementation in future versions
 
 ## 🚀 Quick Start
 
