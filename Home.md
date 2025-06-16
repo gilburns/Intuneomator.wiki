@@ -60,9 +60,10 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 
 ## 🔗 Related Resources
 
+- [Intune Mac Deployment Guide](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/deployment-guide-platform-macos)
 - [Installomator Project](https://github.com/Installomator/Installomator)
 - [Microsoft Graph API Documentation](https://docs.microsoft.com/en-us/graph/)
-- [Intune Mac Deployment Guide](https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/deployment-guide-platform-macos)
+
 
 ---
 
