@@ -100,6 +100,10 @@ Operations show temporary status messages at the bottom:
 ![Status animation](images/status-animation.gif)
 *Animated status updates for user feedback*
 
+### Daemon background status updates:
+Temporary messages indicating status of the system daemon:
+![Daemon Status](images/daemon-processing.gif)
+
 ### Progress Indicators
 During data loading:
 
