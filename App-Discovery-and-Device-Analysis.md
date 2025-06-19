@@ -1,6 +1,6 @@
 # App Discovery and Device Analysis
 
-![App Discovery Overview](images/app-discovery-overview.png)
+![App Discovery Overview](images/app-discovery-overview-new.png)
 
 The App Discovery and Device Analysis system provides powerful capabilities for discovering applications installed across your macOS fleet through Microsoft Intune, matching them with available Installomator labels, and analyzing device deployment patterns. This intelligent system enables administrators to identify automation opportunities and streamline application management across managed devices.
 
