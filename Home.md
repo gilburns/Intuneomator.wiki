@@ -7,6 +7,7 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 ### Getting Started
 - [Initial Setup](Initial-Setup) - First-time configuration and authentication
 - [Creating Your First Automation](Creating-Your-First-Automation) - Step-by-step automation setup
+- [F.A.Q.s](FAQ) - Frequently asked questions about Intuneomator
 
 ### User Interface Guides
 - [Setup Wizard](Setup-Wizard) - Helpful guide for setting up Intuneomator
