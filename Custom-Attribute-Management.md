@@ -20,6 +20,7 @@ With Intuneomator's Custom Attribute management, you can:
 - Delete custom attributes you no longer need
 - Manage group assignments for custom attributes
 - Import custom attributes from Jamf Pro (XML format)
+- [Report](Script-Execution-Reporting) device execution status.
 
 ## Accessing Custom Attribute Management
 

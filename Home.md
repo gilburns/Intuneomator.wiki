@@ -30,7 +30,8 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 ### Reporting
 - [App Installation Status](App-Installation-Status-Reporting) - Installation Status Reports for all Intune apps for any platform
 - [App Discovery](App-Discovery-and-Device-Analysis) - Intune Discovered Apps device reporting with option to add new automation
-
+- [Custom Attribute & Shell Scripts](Script-Execution-Reporting) - Status reporting for both macOS script types
+	
 ### Management
 - [App Categories](App-Category-Management) - Add or Edit custom Intune app categories
 - [Custom Attributes](Custom-Attribute-Management) - Manage Intune Custom Attributes for macOS

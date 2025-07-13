@@ -22,6 +22,7 @@ With Intuneomator's Shell Script management, you can:
 - Manage group assignments for shell scripts
 - Configure execution settings and retry behavior
 - Monitor script deployment and assignment status
+- [Report](Script-Execution-Reporting) device execution status.
 
 ## Accessing Shell Script Management
 
