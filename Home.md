@@ -24,7 +24,18 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 - [Application Discovery](App-Discovery-and-Device-Analysis) - Discover application usage in your environment
 - [Custom Labels](Custom-Labels) - Extend Intuneomator’s automation to fit your needs
 - [Universal Packages](Universal-PKG-Creation) - Combine separate app architectures into one deployment 
+- [Adobe CC Installation](Adobe-Creative-Cloud-Support) - Special support for Adobe's non-standard installation methods 
 - [Teams Notifications](Teams-Notifications-User-Guide): - Stay on top of the automation with comprehensive notifications
+
+### Reporting
+- [App Installation Status](App-Installation-Status-Reporting) - Installation Status Reports for all Intune apps for any platform
+- [App Discovery](App-Discovery-and-Device-Analysis) - Intune Discovered Apps device reporting with option to add new automation
+
+### Management
+- [App Categories](App-Category-Management) - Add or Edit custom Intune app categories
+- [Custom Attributes](Custom-Attribute-Management) - Manage Intune Custom Attributes for macOS
+- [Shell Scripts](Shell-Script-Management) - Manage Intune Shell Scripts for macOS
+- [Web Clips](Web-Clip-Manager) - Manage Intune Web Clips for macOS
 
 ### Troubleshooting
 - [Common Issues](Common-Issues) - Solutions to frequent problems
