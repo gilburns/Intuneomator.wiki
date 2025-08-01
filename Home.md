@@ -13,7 +13,7 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 - [Setup Wizard](Setup-Wizard) - Helpful guide for setting up Intuneomator
 - [Main Window](Main-Window) - Overview of the primary interface
 - [App Edit Interface](App-Edit-Interface) - Configuring individual app automations
-- [Settings & Configuration](Settings-Configuration) - Global application settings
+- [Settings & Configuration](Settings-Interface-Guide) - Global application settings
 - [Certificate Management](Certificate-Generation) - Setting up authentication certificates
 
 ### Advanced Features
@@ -37,6 +37,10 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 - [Custom Attributes](Custom-Attribute-Management) - Manage Intune Custom Attributes for macOS
 - [Shell Scripts](Shell-Script-Management) - Manage Intune Shell Scripts for macOS
 - [Web Clips](Web-Clip-Manager) - Manage Intune Web Clips for macOS
+
+### Intune Reports Export
+- [Reports Export](Reports-Export-Guide) - Export many types of reports from Intune
+- [Reports Scheduling](Scheduled-Reports-Guide) - Schedule and delivery the many types of reports from Intune
 
 ### Troubleshooting
 - [Common Issues](Common-Issues) - Solutions to frequent problems
