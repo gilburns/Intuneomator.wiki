@@ -81,6 +81,14 @@ The Schedule Editor provides comprehensive options for configuring automated rep
 - **Report Type**: Select the Intune report to generate (same options as manual export)
 - **Format**: Choose CSV or JSON output format
 
+#### Column Selection
+- **Column Selection**: Choose which data columns to include in your reports
+- **Select Columns Button**: Opens a searchable dialog showing all available columns for the selected report type
+- **Column Status**: Shows how many columns are selected (e.g., "24 of 67 columns selected")
+- **Smart Defaults**: Reports start with sensible default columns, but you can customize as needed
+
+> **New Feature**: Column selection allows you to customize exactly which data fields are included in your scheduled reports. This is especially useful for reports with many columns (some have 60+ available columns) - you can focus on just the data you need.
+
 ### Schedule Configuration
 
 #### Frequency Options
@@ -98,8 +106,9 @@ The Schedule Editor provides comprehensive options for configuring automated rep
 - **Weekly**: Choose which day of the week (Monday through Sunday)
 - **Monthly**: Choose which day of the month (1st through 31st)
 
-### Filter Configuration
+### Filter and Column Configuration
 
+#### Filtering Options
 Apply the same filtering options available in manual reports:
 
 - **Device Filters**: Filter by device ID, name, compliance state, management agents
@@ -107,7 +116,28 @@ Apply the same filtering options available in manual reports:
 - **User Filters**: Filter by user ID, email, or name
 - **Platform Filters**: Limit results to specific device platforms
 
-> **Tip**: Use filters to keep scheduled reports focused and reduce file sizes.
+#### Advanced Column Selection
+![Column Selection Dialog](images/column-selection-dialog.png)
+*The Column Selection dialog showing searchable columns with checkboxes*
+
+**Using Column Selection:**
+1. Click **"Select Columns"** button next to the report format options
+2. **Search**: Use the search box to quickly find specific columns by name or API key
+3. **Select/Deselect**: Check boxes for columns you want to include
+4. **Bulk Actions**: Use "Select All" or "Deselect All" for quick changes
+5. **Review**: The status shows "X of Y columns selected" to track your selection
+6. **Apply**: Click "OK" to save your column choices
+
+**Column Information Displayed:**
+- **Column Name**: User-friendly display name for the data field
+- **API Key**: The technical field name used by Microsoft Graph API
+- **Checkbox**: Select/deselect individual columns
+
+> **Tips**: 
+> - Use filters to reduce the number of records, and column selection to reduce the data fields per record
+> - Search functionality is essential when working with reports that have 60+ available columns
+> - Column selections are saved with each scheduled report for consistency
+> - Start with default columns and then customize based on your specific needs
 
 ### Delivery Configuration
 
@@ -226,6 +256,7 @@ Use these variables in custom message templates:
 **Resource Management**
 - Limit concurrent scheduled reports to avoid system overload
 - Use filters to reduce processing time and storage requirements
+- **Use column selection** to reduce file sizes and processing time by excluding unnecessary data fields
 - Monitor disk space for temporary files during processing
 
 **Network Considerations**
@@ -239,6 +270,7 @@ Use these variables in custom message templates:
 - **Report Type**: Device Compliance Summary
 - **Schedule**: Daily at 6:00 AM
 - **Filters**: Non-compliant devices only
+- **Columns**: Essential compliance fields only (Device Name, Compliance State, Last Contact, User)
 - **Delivery**: Azure Storage with 7-day shareable links
 - **Notifications**: Teams channel for IT Security team
 
@@ -246,6 +278,7 @@ Use these variables in custom message templates:
 - **Report Type**: Devices with Inventory
 - **Schedule**: Weekly on Mondays at 8:00 AM
 - **Filters**: All active devices, last contact within 30 days
+- **Columns**: Core inventory fields (Device Name, Model, OS Version, Storage, Memory, Last Contact)
 - **Delivery**: Azure Storage in `/inventory/weekly/` folder
 - **Notifications**: Teams channel for IT Operations
 
@@ -253,6 +286,7 @@ Use these variables in custom message templates:
 - **Report Type**: Device Enrollment Activity  
 - **Schedule**: Monthly on the 1st at 9:00 AM
 - **Filters**: Previous month's data only
+- **Columns**: High-level metrics only (Enrollment Date, Platform, Status, User Count)
 - **Delivery**: Azure Storage with 30-day shareable links
 - **Notifications**: Teams channel for IT Leadership
 
