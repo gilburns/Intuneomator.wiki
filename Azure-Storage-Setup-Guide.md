@@ -7,9 +7,8 @@ This guide provides step-by-step instructions for setting up Azure Storage with 
 2. [Creating Azure Storage Account](#creating-azure-storage-account)
 3. [Authentication Method 1: Storage Account Key](#authentication-method-1-storage-account-key)
 4. [Authentication Method 2: SAS Token](#authentication-method-2-sas-token)
-5. [Authentication Method 3: Azure AD OAuth (Future Implementation)](#authentication-method-3-azure-ad-oauth-future-implementation)
-6. [Testing Your Configuration](#testing-your-configuration)
-7. [Troubleshooting](#troubleshooting)
+5. [Testing Your Configuration](#testing-your-configuration)
+6. [Troubleshooting](#troubleshooting)
 
 ## Prerequisites
 
