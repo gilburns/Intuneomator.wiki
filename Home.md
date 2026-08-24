@@ -63,9 +63,14 @@ Welcome to the Intuneomator documentation! This tool automates the deployment of
 
 - **Installomator Integration**: Supports 900+ pre-configured application labels
 - **Multiple Deployment Types**: DMG, PKG, and Line of Business (LOB) delivery
+- **CLI App Installation**: Package Installomator labels that install via command-line installer tools into a custom PKG
 - **Architecture Support**: Universal, ARM64, and Intel targeting
 - **PKG Building**: Convert DMG to PKG to utilize the pre/post script functionality
 - **Universal PKG**: Convert two separate apps (ARM and Intel) into a single universal PKG
+- **Custom Intune Display Name**: Override the default Installomator label name shown in Intune and Company Portal
+- **Single App Policy**: Update the same Intune app record in place across versions instead of creating a new record for every release
+- **Pause Automation**: Freeze any automation on its current version without removing its configuration
+- **Automation Readiness Detail**: See exactly which required items are missing for apps that aren't ready for automation
 - **Automated Scheduling**: Set up recurring automation runs
 - **Script Support**: Pre/post installation scripts for PKG type deployments
 - **Group Targeting**: Precise user and device group assignments

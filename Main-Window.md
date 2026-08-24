@@ -29,6 +29,18 @@ The main table displays all configured app automations with the following column
 - **Green**: Ready for automation
 - ![Not ready icon](images/status-not-ready.png) 
 - **Yellow**: Missing required files or configuration
+- ![Paused icon](images/status-paused.png)
+- **Red**: Automation is paused — the title stays fully configured but won't check for or install new versions until it's resumed. See [App Edit Interface](App-Edit-Interface.md) for how to pause and resume an automation.
+
+#### Detailed Readiness Tooltips
+Hover over the Validation icon (or the app's Name or Arch columns) to see a full readiness report instead of just a status label:
+
+- **Ready for Automation**: Confirms every requirement is met
+- **Not Ready for Automation**: Lists every specific item that's missing or invalid — e.g. an empty required metadata field, a missing or empty shell script, missing or empty assignments, or a label folder that isn't named `label_GUID` — so you know exactly what to fix without having to open the [App Edit Interface](App-Edit-Interface.md) first
+- **Automation Paused**: Reminds you the title is paused; paused status takes precedence over the readiness check
+
+![Validation tooltip detail](images/validation-tooltip-missing-items.png)
+*Hovering over a "Not Ready" app shows the specific missing items*
 
 #### Cloud Status Column
 - ![Upload count](images/cloud-status-count.png) 
@@ -139,6 +151,7 @@ During data loading:
 
 2. **Validate Configuration**
    - Check for green validation checkmark
+   - Hover over a yellow icon to see exactly which requirements are missing
    - Fix any missing requirements
 
 3. **Test Automation**

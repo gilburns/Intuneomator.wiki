@@ -84,6 +84,7 @@ Intuneomator transforms Installomator's local installation capabilities into an 
 **Package Creation**
 - **DMG Applications**: Repackages .app bundles into deployment-ready DMGs or PKGs
 - **PKG Installers**: Validates and processes existing installer packages  
+- **CLI Installers**: For labels that install via a `CLIInstaller` command and `CLIArguments` instead of a DMG or PKG, Intuneomator can wrap the install into a custom PKG — see [CLI App Installation](App-Edit-Interface.md#-cli-app-installation)
 - **LOB Applications**: Creates Line-of-Business packages for Intune deployment
 - **Universal Binaries**: Splits or optimizes based on target architecture
 
